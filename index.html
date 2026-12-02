@@ -10,10 +10,6 @@
     <title>Unity Web Player | ARGO</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-      <style id="argo-safe-top">
-      html, body { background: #000; height: 100%; overflow: hidden }
-      #unity-container.unity-mobile { top: env(safe-area-inset-top, 0px); left: 0; right: 0; bottom: 0; width: auto; height: auto }
-    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -65,12 +61,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/75ea14f2fd189f8630dd19578271cd74.loader.js";
+      var loaderUrl = buildUrl + "/e055f14c1711c65c718906e040971441.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/e149c97e12a3f3fffda83e85bafe2ec9.data.unityweb",
+        dataUrl: buildUrl + "/6e017abd60bcff7e97630e96b9fa9efa.data.unityweb",
         frameworkUrl: buildUrl + "/245d01f468cfd67e4b3363a60afc7f16.framework.js.unityweb",
-        codeUrl: buildUrl + "/91f1ca430de22eef910f2aa4d132d49d.wasm.unityweb",
+        codeUrl: buildUrl + "/2b36cbbcb696f2282c0f625bd4d9b8dc.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -80,7 +76,7 @@
 
         companyName: "DefaultCompany",
         productName: "ARGO",
-        productVersion: "1.1202.14",
+        productVersion: "1.1202.15",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -111,7 +107,7 @@
 
         var meta = document.createElement('meta');
         meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes, viewport-fit=cover';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
         document.getElementsByTagName('head')[0].appendChild(meta);
         document.querySelector("#unity-container").className = "unity-mobile";
         canvas.className = "unity-mobile";
