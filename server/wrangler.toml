@@ -1,0 +1,8 @@
+name = "argo-server"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "argo-db"
+database_id = "77e9bd21-a916-4d41-b4f8-084144e6ed4d"
